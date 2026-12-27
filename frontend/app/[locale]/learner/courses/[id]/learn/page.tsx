@@ -1,5 +1,3 @@
-export const instant = false;
-
 import { setRequestLocale } from "next-intl/server";
 import LearnPlayer from "./LearnPlayer";
 

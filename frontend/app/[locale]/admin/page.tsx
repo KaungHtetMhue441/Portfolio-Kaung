@@ -79,7 +79,7 @@ export default async function AdminDashboard({ params }: PageProps<"/[locale]/ad
             <div className="space-y-1">
               {group.items.slice(0, 3).map((item) => (
                 <Link key={item.href} href={item.href} className="flex min-h-8 items-center justify-between gap-2 rounded-md px-2 text-xs text-slate-400 transition hover:bg-white/[0.04] hover:text-cyan-200 focus-visible:outline-2 focus-visible:outline-cyan-300">
-                  <span>{item.key === "dashboard" ? tNav("dashboard") : t(item.key)}</span><ArrowRight size={13} className="text-slate-600 transition group-hover/card:translate-x-0.5" />
+                  <span>{t(item.key)}</span><ArrowRight size={13} className="text-slate-600 transition group-hover/card:translate-x-0.5" />
                 </Link>
               ))}
             </div>
